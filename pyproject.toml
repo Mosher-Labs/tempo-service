@@ -9,7 +9,7 @@ dependencies = [
     # builds ship cp314 wheels only.
     "essentia==2.1b6.dev1389",
     "fastapi==0.165.0",
-    "uvicorn==0.54.0",
+    "uvicorn==0.55.0",
     "requests==2.34.2",
 ]
 
