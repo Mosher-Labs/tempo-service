@@ -8,7 +8,7 @@ dependencies = [
     # Newest Essentia with Python 3.12 wheels for Linux and macOS. Later
     # builds ship cp314 wheels only.
     "essentia==2.1b6.dev1389",
-    "fastapi==0.165.0",
+    "fastapi==0.166.0",
     "uvicorn==0.56.0",
     "requests==2.34.2",
 ]
