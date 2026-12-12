@@ -7,7 +7,7 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
     # Newest Essentia with Python 3.12 wheels for Linux and macOS. Later
     # builds ship cp314 wheels only.
-    "essentia==2.1b6.dev1389",
+    "essentia==2.1b6.dev1438",
     "fastapi==0.166.0",
     "uvicorn==0.56.0",
     "requests==2.34.2",
